@@ -40,5 +40,5 @@ Self-built project portfolio covering Claude Agent SDK, LangGraph, CrewAI, MCP, 
 ---
 
 ### Connect
-- LinkedIn: [linkedin.com/in/rrvenkatrama](https://www.linkedin.com/in/rrvenkatrama)
+- LinkedIn: [linkedin.com/in/rvrajesh123](https://www.linkedin.com/in/rvrajesh123)
 - Email: rrvenkatrama@gmail.com
