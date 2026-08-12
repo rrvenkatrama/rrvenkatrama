@@ -7,6 +7,10 @@ Building agent systems that ship. Open-source framework author. Angel investor a
 
 ### Featured Projects
 
+**[ProjectMetrix](https://projectmetrix.dev)** — Agentic AI project, program & portfolio management for enterprise IT
+A real critical-path scheduling engine paired with AI assistants that learn from an organization's own delivery history: planning, risk prediction, task follow-up, automated reporting, and a chatbot that previews the schedule impact of every change before applying it. Handles 1,000+ task plans in the browser.
+[Live demo](https://rrvenkatrama.github.io/projectmetrix-prototype/) · [Scheduling engine](https://github.com/rrvenkatrama/cpm-scheduling-engine) (MIT, 25 tests) · [Prototype source](https://github.com/rrvenkatrama/projectmetrix-prototype)
+
 **[HPRC Framework](https://github.com/HPRCFramework/hprc-framework)** — Open-source AI-native HTML templating engine
 Apache-2.0. A templating system designed from the ground up for LLM-generated UIs: predictable structure, agent-friendly composition, no framework lock-in.
 
